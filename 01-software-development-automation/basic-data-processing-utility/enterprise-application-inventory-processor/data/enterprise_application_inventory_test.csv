@@ -1,0 +1,6 @@
+ApplicationID,ApplicationName,BusinessUnit,Environment,Status,Criticality,ApplicationOwner,LastReviewed
+APP-051,Customer Portal,Finance,Production,Active,Urgent,Jane Smith,2026-11-15
+APP-052,Billing Platform,Finance,Production,Active,High,John Smith,2026-11-15
+APP-052,Reporting Service,Operations,Test,Under Review,Medium,Mary Jones,2026-11-20
+APP-053,Inventory Manager,Logistics,Development,Active,,Robert Brown,2026-11-22
+APP-054,Employee Directory,Human Resources,Staging,Active,Low,,2026-11-25

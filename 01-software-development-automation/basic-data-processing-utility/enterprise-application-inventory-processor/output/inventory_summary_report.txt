@@ -1,0 +1,39 @@
+ENTERPRISE APPLICATION INVENTORY SUMMARY
+========================================
+
+Total applications processed: 5
+
+APPLICATIONS BY BUSINESS UNIT
+----------------------------------------
+Finance: 2
+Human Resources: 1
+Logistics: 1
+Operations: 1
+
+APPLICATIONS BY ENVIRONMENT
+----------------------------------------
+Development: 1
+Production: 2
+Staging: 1
+Test: 1
+
+APPLICATIONS BY CRITICALITY
+----------------------------------------
+: 1
+High: 1
+Low: 1
+Medium: 1
+Urgent: 1
+
+APPLICATIONS BY STATUS
+----------------------------------------
+Active: 4
+Under Review: 1
+
+DATA VALIDATION RESULTS
+----------------------------------------
+Missing values found: 2
+Duplicate IDs found: 1
+Invalid Criticality values: 1
+Invalid Environment values: 0
+Invalid Status values: 0
