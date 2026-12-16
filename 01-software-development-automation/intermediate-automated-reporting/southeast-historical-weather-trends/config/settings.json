@@ -1,0 +1,44 @@
+
+{
+  "noaa": {
+    "base_url": "https://www.ncei.noaa.gov/access/services/data/v1",
+    "dataset": "daily-summaries",
+    "data_types": [
+      "TMAX",
+      "TMIN",
+      "PRCP"
+    ],
+    "units": "metric",
+    "format": "json",
+    "include_attributes": true
+  },
+  "retrieval": {
+    "connect_timeout_seconds": 10,
+    "read_timeout_seconds": 60,
+    "max_attempts": 3,
+    "retry_delays_seconds": [
+      2,
+      5
+    ],
+    "batching": "annual"
+  },
+  "reporting": {
+    "default_intervals": [
+      "daily",
+      "weekly",
+      "monthly",
+      "annual"
+    ],
+    "week_starts_on": "monday",
+    "temperature_unit": "C",
+    "precipitation_unit": "mm"
+  },
+  "cache": {
+    "directory": "data/cache",
+    "default_mode": "incremental"
+  },
+  "paths": {
+    "output_directory": "output",
+    "log_directory": "logs"
+  }
+}

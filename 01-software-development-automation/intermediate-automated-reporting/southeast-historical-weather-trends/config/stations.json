@@ -1,0 +1,85 @@
+
+{
+  "stations": [
+    {
+      "station_id": "USW00003820",
+      "city": "Augusta",
+      "state": "GA",
+      "station_name": "AUGUSTA BUSH FIELD AIRPORT",
+      "latitude": 33.36517,
+      "longitude": -81.96353,
+      "elevation_m": 40.9,
+      "record_start": "1942-12-01"
+    },
+    {
+      "station_id": "USW00013874",
+      "city": "Atlanta",
+      "state": "GA",
+      "station_name": "ATLANTA HARTSFIELD JACKSON INTERNATIONAL AIRPORT",
+      "latitude": 33.62972,
+      "longitude": -84.44224,
+      "elevation_m": 308.2,
+      "record_start": "1930-01-01"
+    },
+    {
+      "station_id": "USW00003822",
+      "city": "Savannah",
+      "state": "GA",
+      "station_name": "SAVANNAH HILTON HEAD INTERNATIONAL AIRPORT",
+      "latitude": 32.13133,
+      "longitude": -81.20230,
+      "elevation_m": 8.7,
+      "record_start": "1948-01-01"
+    },
+    {
+      "station_id": "USW00013880",
+      "city": "Charleston",
+      "state": "SC",
+      "station_name": "CHARLESTON INTL. AIRPORT",
+      "latitude": 32.89945,
+      "longitude": -80.04070,
+      "elevation_m": 11.8,
+      "record_start": "1937-03-01"
+    },
+    {
+      "station_id": "USW00013883",
+      "city": "Columbia",
+      "state": "SC",
+      "station_name": "COLUMBIA METROPOLITAN AIRPORT",
+      "latitude": 33.94225,
+      "longitude": -81.11802,
+      "elevation_m": 68.3,
+      "record_start": "1942-04-24"
+    },
+    {
+      "station_id": "USW00013889",
+      "city": "Jacksonville",
+      "state": "FL",
+      "station_name": "JACKSONVILLE INTERNATIONAL AIRPORT",
+      "latitude": 30.49529,
+      "longitude": -81.69374,
+      "elevation_m": 7.2,
+      "record_start": "1938-04-01"
+    },
+    {
+      "station_id": "USW00012815",
+      "city": "Orlando",
+      "state": "FL",
+      "station_name": "ORLANDO INTERNATIONAL AIRPORT",
+      "latitude": 28.41822,
+      "longitude": -81.32413,
+      "elevation_m": 27.1,
+      "record_start": "1952-05-16"
+    },
+    {
+      "station_id": "USW00013722",
+      "city": "Raleigh",
+      "state": "NC",
+      "station_name": "RALEIGH DURHAM INTERNATIONAL AIRPORT",
+      "latitude": 35.89227,
+      "longitude": -78.78194,
+      "elevation_m": 120.5,
+      "record_start": "1944-05-18"
+    }
+  ]
+}
