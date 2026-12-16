@@ -1,0 +1,79 @@
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Retrieved weather data cache
+data/cache/
+
+# Generated reports and output
+output/
+
+
+# Application logs
+logs/
+*.log
+
+# Test and tooling artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Retrieved weather data cache
+data/cache/
+
+# Generated reports and output
+output/
+*.xlsx
+*.xls
+
+# Application logs
+logs/
+*.log
+
+# Test and tooling artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
