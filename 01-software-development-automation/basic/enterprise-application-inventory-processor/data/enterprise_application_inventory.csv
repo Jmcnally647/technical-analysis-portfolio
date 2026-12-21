@@ -1,0 +1,51 @@
+﻿ApplicationID,ApplicationName,BusinessUnit,Environment,Status,Criticality,ApplicationOwner,LastReviewed
+APP-001,Enterprise Resource Portal,Corporate IT,Production,Active,Critical,Jordan Blake,10/15/2026
+APP-002,Financial Reporting Suite,Finance,Production,Active,High,Morgan Ellis,9/22/2026
+APP-003,Workforce Management System,Human Resources,Production,Active,High,Taylor Reed,11/3/2026
+APP-004,Engineering Data Repository,Engineering,Production,Active,Critical,Casey Morgan,10/8/2026
+APP-005,Procurement Management Tool,Procurement,Production,Active,Medium,Riley Bennett,8/19/2026
+APP-006,Quality Assurance Tracker,Quality Assurance,Test,Active,Medium,Alex Parker,10/27/2026
+APP-007,Network Monitoring Console,Infrastructure,Production,Active,Critical,Jamie Carter,11/12/2026
+APP-008,Asset Management Database,Corporate IT,Production,Active,High,Drew Sullivan,9/14/2026
+APP-009,Customer Support Portal,Customer Operations,Production,Active,High,Robin Hayes,10/30/2026
+APP-010,Training Administration System,Human Resources,Staging,Under Review,Low,Sam Mitchell,7/18/2026
+APP-011,Software Deployment Manager,Engineering,Development,Active,High,Chris Dalton,11/1/2026
+APP-012,Contract Management System,Legal,Production,Active,High,Lee Anderson,8/25/2026
+APP-013,Business Intelligence Dashboard,Corporate IT,Production,Active,High,Jesse Turner,10/11/2026
+APP-014,Legacy Inventory Tracker,Logistics,Production,Retired,Low,Pat Morgan,12/15/2025
+APP-015,Security Event Analyzer,Information Security,Production,Active,Critical,Avery Collins,11/20/2026
+APP-016,Project Scheduling Platform,Program Management,Production,Active,Medium,Quinn Foster,9/29/2026
+APP-017,Engineering Test Environment,Engineering,Test,Active,High,Devon Brooks,10/17/2026
+APP-018,Records Management Portal,Corporate Services,Production,Active,Medium,Emerson Gray,8/12/2026
+APP-019,Identity Access Manager,Infrastructure,Production,Active,Critical,Skyler James,11/16/2026
+APP-020,Operations Status Dashboard,Operations,Staging,Under Review,Medium,Finley Ross,7/30/2026
+APP-021,Database Administration Console,Corporate IT,Development,Active,High,Reese Cooper,10/21/2026
+APP-022,Supply Chain Analytics,Logistics,Production,Active,High,Kendall Price,9/5/2026
+APP-023,Compliance Documentation Hub,Information Security,Production,Active,High,Blair Evans,11/7/2026
+APP-024,Employee Benefits Portal,Human Resources,Production,Active,Medium,Payton Scott,8/28/2026
+APP-025,Automated Build Manager,Engineering,Development,Active,High,Rowan Kelly,10/25/2026
+APP-026,Facilities Request System,Facilities,Production,Active,Low,Charlie Ward,9/17/2026
+APP-027,Enterprise Messaging Gateway,Infrastructure,Production,Active,Critical,Dakota Hughes,11/14/2026
+APP-028,Customer Analytics Platform,Customer Operations,Test,Under Review,High,Arden Murphy,10/2/2026
+APP-029,Change Management Register,Corporate IT,Production,Active,High,Phoenix Bell,11/9/2026
+APP-030,Legacy Document Archive,Corporate Services,Production,Retired,Low,Remy Bailey,11/22/2025
+APP-031,Engineering Requirements Database,Engineering,Production,Active,High,Shiloh Rivera,10/19/2026
+APP-032,Financial Forecasting Tool,Finance,Development,Active,Medium,Marley James,9/11/2026
+APP-033,Incident Management Platform,Information Security,Production,Active,Critical,Noah Bennett,11/18/2026
+APP-034,Enterprise Search Service,Corporate IT,Staging,Under Review,Medium,Elliot Brooks,8/7/2026
+APP-035,Configuration Tracking System,Engineering,Production,Active,High,Harper Coleman,10/29/2026
+APP-036,Manufacturing Operations Portal,Operations,Production,Active,High,Remington Hayes,9/26/2026
+APP-037,Software License Manager,Procurement,Production,Active,Medium,Frankie Turner,10/6/2026
+APP-038,Network Configuration Repository,Infrastructure,Test,Active,High,Andy Foster,11/5/2026
+APP-039,Enterprise Risk Register,Corporate Services,Production,Active,High,Justice Morgan,9/20/2026
+APP-040,Legacy Reporting Database,Finance,Production,Retired,Low,Shawn Parker,10/30/2025
+APP-041,Automated Testing Framework,Quality Assurance,Development,Active,Medium,Cameron Ellis,11/2/2026
+APP-042,Business Continuity Planner,Operations,Production,Active,High,Ali Carter,10/13/2026
+APP-043,Vendor Relationship Portal,Procurement,Staging,Under Review,Medium,Milan Reed,8/16/2026
+APP-044,Data Integration Gateway,Corporate IT,Production,Active,Critical,Sage Mitchell,11/21/2026
+APP-045,Technical Knowledge Repository,Engineering,Production,Active,Medium,Lennon Gray,9/8/2026
+APP-046,Customer Account Manager,Customer Operations,Production,Active,High,Billie Ross,10/23/2026
+APP-047,Enterprise Reporting Engine,Corporate IT,Test,Active,High,Kai Anderson,11/11/2026
+APP-048,Legacy Procurement Database,Procurement,Production,Retired,Low,Indigo Scott,9/19/2025
+APP-049,Security Compliance Dashboard,Information Security,Production,Active,Critical,Shay Collins,11/19/2026
+APP-050,Operations Resource Planner,Operations,Development,Under Review,Medium,August Dalton,10/4/2026
