@@ -1,6 +1,6 @@
 # Comparative Analysis — Baseline vs. Structured AI Prompting
 
-## Simulated GDOT Traffic Data Assessment
+## GDOT Traffic Data Assessment
 
 **Cobb, Fulton, and Gwinnett Counties | 2015–2025**
 
@@ -13,7 +13,7 @@
 
 # 1. Executive Summary
 
-This evaluation compares two AI-assisted analytical approaches applied to the same simulated Georgia Department of Transportation (GDOT) traffic-data assessment.
+This evaluation compares two AI-assisted analytical approaches applied to the same publicly available Georgia Department of Transportation (GDOT) traffic datasets as part of a simulated portfolio assessment.
 
 The objective was to determine whether a structured, sequential prompt architecture could improve analytical completeness, verification, evidence quality, and practical usefulness compared with a single broad analytical prompt.
 
@@ -37,9 +37,9 @@ The structured approach expanded that foundation through more deliberate examina
 
 - **Analytical completeness improved:** The structured workflow addressed several important questions that the baseline identified only partially or recommended for further investigation.
 - **Analytical depth improved:** The staged approach produced more detailed comparisons, including functional-class analysis and truck-related reconciliation.
-- **Verification improved:** A dedicated stage reproduced key calculations and documented methodological qualifications.
+- **Numerical verification improved:** A dedicated stage reproduced key calculations and documented methodological qualifications.
 - **Evidence traceability improved:** Findings were organized into discrete deliverables with supporting calculations and explicit limitations.
-- **Practical usefulness improved:** The final recommendations were more closely connected to independently reviewed findings.
+- **Practical usefulness improved:** The final recommendations were more closely connected to reviewed findings.
 - **Efficiency trade-offs remain:** The structured workflow required more prompt design, execution, review, and documentation effort.
 
 ## Overall Assessment
@@ -52,7 +52,8 @@ The baseline approach remains useful for initial exploration and situations wher
 
 ---
 
-# 2. Experiment Background and Objectives
+<details>
+<summary><strong>2. Experiment Background and Objectives</strong></summary>
 
 ## 2.1 Project Context
 
@@ -62,15 +63,15 @@ The source materials included:
 
 - Historical AADT and truck-percentage workbook covering 2015–2025.
 - Annualized traffic statistics workbook for 2025.
-- Georgia Traffic Monitoring Guide.
-- TADA Quick Reference Guide.
+- 2025 Georgia Traffic Monitoring Program documentation.
 - GDOT Traffic Rounding Rules.
+- TrafficCountsApp Quick Reference documentation.
 
 The analytical scope included dataset structure, record completeness, station identification, historical traffic patterns, functional road classifications, truck-related measurements, and documented GDOT traffic-monitoring practices.
 
 The assignment was designed to demonstrate how AI-assisted analytical methods could support technology and data research, evaluation, and evidence-based recommendations.
 
-This was a simulated portfolio assignment, not an actual GDOT engagement or official evaluation.
+This was a simulated portfolio assignment using publicly available traffic data, not an actual GDOT engagement or official evaluation.
 
 ## 2.2 Experiment Objective
 
@@ -81,7 +82,7 @@ The evaluation considered:
 - Accuracy of reported findings.
 - Completeness of the analytical assessment.
 - Depth of investigation.
-- Independent verification.
+- Numerical verification.
 - Evidence quality and traceability.
 - Practical usefulness of recommendations.
 - Relative execution and documentation effort.
@@ -100,13 +101,24 @@ The two approaches used the same AI platform and underlying source materials.
 | Independent verification | No dedicated verification stage | Dedicated Stage 4 |
 | Final synthesis | Included in initial response | Dedicated Stage 5 |
 
-The experiment was intended to isolate the effect of prompt design and workflow organization.
+The experiment was intended to examine the effect of prompt design and workflow organization.
 
 It was not designed as a controlled benchmark of different AI models or platforms.
 
+### Baseline Execution Clarification
+
+The baseline was one analytical execution using a single consolidated prompt and the complete set of source materials. The two Excel workbooks were attached initially, followed by the supporting PDF reference documents.
+
+The supplemental message accompanying the additional uploads clarified that the complete source set was available and authorized execution of the original prompt.
+
+This attachment sequence did not constitute a second baseline experiment or a separate analytical run. Both approaches were evaluated using the same underlying datasets and supporting reference materials.
+
+</details>
+
 ---
 
-# 3. Baseline Prompt Approach
+<details>
+<summary><strong>3. Baseline Prompt Approach</strong></summary>
 
 ## 3.1 Method
 
@@ -122,6 +134,11 @@ The request covered:
 
 Copilot generated a consolidated assessment in one response.
 
+The original prompt and resulting Copilot analysis are retained as separate project deliverables:
+
+- `baseline-prompt.md`
+- `baseline-analysis-output.md`
+
 ## 3.2 Baseline Strengths
 
 The initial response demonstrated several useful analytical capabilities.
@@ -133,7 +150,7 @@ It also recognized:
 - Missing truck-related information.
 - Differences between means and medians.
 - The importance of changing station populations.
-- Limitations of interpreting AADT as congestion.
+- Limitations of interpreting Annual Average Daily Traffic (AADT) as congestion.
 - Potential effects of the 2020 reporting pattern.
 - The need for additional investigation before drawing causal conclusions.
 
@@ -152,7 +169,7 @@ Several important opportunities remained incomplete.
 | Rounding conventions | Documentation was available | Did not test the published increments against actual AADT values |
 | Truck-related fields | Identified missingness | Did not fully reconcile the two workbooks' truck measurements |
 | Cross-workbook consistency | Identified the relationship | Did not provide the same depth of field-level qualification |
-| Independent verification | Produced numerical findings | No dedicated stage to reproduce calculations and challenge prior conclusions |
+| Independent verification | Produced numerical findings | No dedicated verification stage to reproduce calculations and challenge prior conclusions |
 
 The baseline also contained a preliminary qualitative scorecard. It was explicitly identified as subjective rather than a benchmarked performance evaluation.
 
@@ -166,9 +183,12 @@ Several important questions were identified without being resolved through addit
 
 **Assessment:** Useful for rapid orientation and preliminary analysis, but less suitable as the sole analytical workflow for a complex, evidence-dependent assessment.
 
+</details>
+
 ---
 
-# 4. Structured Five-Stage Approach
+<details>
+<summary><strong>4. Structured Five-Stage Approach</strong></summary>
 
 ## 4.1 Method
 
@@ -201,7 +221,7 @@ It identified:
 - GDOT reporting periods and collection practices.
 - Initial coverage and structural limitations.
 
-A key finding was that all 25,790 annualized Station IDs matched historical records with populated 2025 AADT values.
+A key finding was that all 2,985 Station IDs in the 2025 annualized dataset matched records in the historical workbook. The historical inventory contained 212 additional distinct Station IDs that did not appear in the annualized dataset.
 
 This stage also established the distinction between the historical time-series workbook and the more detailed 2025 annualized workbook.
 
@@ -246,7 +266,7 @@ It also showed why changing station populations and differences between means an
 
 The fourth stage was a significant distinction between the two approaches.
 
-Copilot independently reproduced the principal numerical findings from the earlier stages and examined the methodology used to generate them.
+Copilot used a separate calculation process to reproduce principal numerical findings from the earlier stages and examine the methodology used to generate them.
 
 Verification covered:
 
@@ -294,9 +314,12 @@ It also avoided treating Estimated or Calculated values as automatic evidence of
 
 **Contribution:** Converted the preceding analytical work into a coherent set of findings and practical recommendations.
 
+</details>
+
 ---
 
-# 5. Comparative Evaluation Matrix
+<details>
+<summary><strong>5. Comparative Evaluation Matrix</strong></summary>
 
 The following assessment uses qualitative judgments based on the documented outputs.
 
@@ -304,7 +327,7 @@ It is not a statistically validated benchmark or a measured AI performance score
 
 | Evaluation dimension | Baseline approach | Structured approach | Comparative assessment |
 |---|---|---|---|
-| Accuracy | Useful numerical findings; limited independent checking | Dedicated numerical verification and methodological review | Structured approach stronger |
+| Accuracy and verification | Useful numerical findings; limited independent checking | Dedicated numerical verification and methodological review | Structured approach stronger in verification |
 | Completeness | Identified major patterns and some limitations | Expanded field-level, geographic, and methodological investigations | Structured approach stronger |
 | Analytical depth | Primarily descriptive with selected comparisons | Historical, matched-station, functional-class, and truck-related analysis | Structured approach stronger |
 | Verification | No dedicated verification stage | Independent verification stage with supplemental calculations | Structured approach stronger |
@@ -312,15 +335,15 @@ It is not a statistically validated benchmark or a measured AI performance score
 | Practical usefulness | Useful initial overview and recommendations | Prioritized recommendations tied to specific findings | Structured approach stronger |
 | Efficiency | Simpler prompt and lower execution overhead | More prompt design, sequential execution, and review | Baseline simpler |
 
-## 5.1 Accuracy
+## 5.1 Accuracy and Verification
 
 The structured workflow provided stronger evidence of numerical reliability because it included a dedicated verification stage.
 
-Stage 4 reproduced the principal results and documented methodological qualifications.
+Stage 4 reproduced principal calculations through a separate calculation process and documented methodological qualifications.
 
-However, independent verification should not be interpreted as proof that every source-data assumption or interpretation was correct.
+However, reproducing calculations does not independently establish the accuracy of the underlying source measurements, field definitions, or every analytical interpretation.
 
-**Assessment:** Structured approach demonstrated stronger verification and greater confidence in the reported calculations.
+**Assessment:** The structured approach demonstrated stronger numerical verification and greater traceability, but source-data accuracy and unresolved methodological questions remained subject to qualification.
 
 ## 5.2 Completeness
 
@@ -370,11 +393,14 @@ The structured workflow required prompt architecture, five sequential executions
 
 No controlled execution-time measurements were collected, so exact time or productivity improvements cannot be established.
 
-**Assessment:** The baseline was simpler and likely more efficient for a quick exploratory overview. The structured approach required greater effort but delivered more analytical coverage and documentation.
+**Assessment:** The baseline was simpler and more efficient to execute for a quick exploratory overview. The structured approach required greater effort but delivered more analytical coverage and documentation.
+
+</details>
 
 ---
 
-# 6. Detailed Comparative Findings
+<details>
+<summary><strong>6. Detailed Comparative Findings</strong></summary>
 
 The following examples demonstrate where the structured workflow added meaningful analytical value.
 
@@ -432,11 +458,14 @@ No tested records differed by more than 0.1 percentage points.
 
 **Improvement:** The structured approach made verification an explicit part of the analytical process rather than treating the initial AI response as the final result.
 
-**Remaining limitation:** AI-generated verification still required human review and should not be treated as a substitute for independent source-data inspection.
+**Remaining limitation:** AI-generated analysis and verification still required human review and should not be treated as substitutes for independent source-data inspection.
+
+</details>
 
 ---
 
-# 7. Trade-Offs and Limitations
+<details>
+<summary><strong>7. Trade-Offs and Limitations</strong></summary>
 
 ## 7.1 Additional Workflow Effort
 
@@ -488,9 +517,12 @@ However, no formal time-and-motion study was conducted.
 
 The experiment therefore cannot establish an exact productivity gain, percentage reduction in errors, or return on effort.
 
+</details>
+
 ---
 
-# 8. Lessons Learned
+<details>
+<summary><strong>8. Lessons Learned</strong></summary>
 
 The experiment produced several practical lessons for AI-assisted analytical work.
 
@@ -527,7 +559,7 @@ The assessment distinguished:
 - Confirmed missing information.
 - Potential anomalies requiring investigation.
 - Unresolved reporting-convention differences.
-- Verified numerical relationships.
+- Reproduced numerical relationships.
 - Analytical limitations.
 
 This distinction improved the credibility of the final report.
@@ -544,9 +576,12 @@ A broad prompt remains useful for initial discovery.
 
 A structured workflow is more appropriate when the assignment involves multiple sources, complex relationships, material data-quality concerns, or recommendations that must be defensible.
 
+</details>
+
 ---
 
-# 9. Final Assessment and Recommendations
+<details>
+<summary><strong>9. Final Assessment and Recommendations</strong></summary>
 
 ## 9.1 Overall Comparative Assessment
 
@@ -598,15 +633,18 @@ It provided clearer separation between data discovery, quality assessment, stati
 
 Most importantly, it demonstrated that effective AI-assisted analysis requires more than generating an answer. It requires a deliberate process for establishing what the source data supports, independently checking the results, and communicating what remains uncertain.
 
+</details>
+
 ---
 
-## 10. Portfolio Context and Disclosure
+<details>
+<summary><strong>10. Portfolio Context and Disclosure</strong></summary>
 
-This project is a fictional portfolio assignment using publicly available GDOT traffic data and simulated analytical work.
+This project is a simulated portfolio assignment using publicly available GDOT traffic data and simulated analytical work.
 
 The two prompting approaches were executed using Microsoft Copilot and the same underlying source materials. The comparison evaluates prompt architecture and workflow methodology, not the relative performance of different AI platforms or models.
 
-The numerical findings were independently reviewed and reproduced where documented. Remaining limitations and unresolved questions are explicitly identified.
+The numerical findings were reviewed and reproduced through documented verification activities where applicable. The assessment distinguishes reproduced calculations from source-data accuracy, analytical interpretations, and unresolved questions.
 
 This work does not represent an official GDOT assessment, an actual client engagement, or an endorsement by GDOT.
 
@@ -620,3 +658,5 @@ The project demonstrates applied capabilities in:
 - Independent verification.
 - Evidence-based recommendations.
 - Analytical documentation and governance.
+
+</details>
