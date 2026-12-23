@@ -1,0 +1,100 @@
+BASE 3209 2985 unique 3197
+COUNTIES [('067', 830, 735), ('121', 1599, 1529), ('135', 780, 721)]
+HIST MISSING denominator 3209
+Functional Class 76 2.37%
+Latitude 0 0.00%
+Longitude 0 0.00%
+AADT_2025 224 6.98%
+Truck%_2025 1824 56.84%
+AADT_2024 227 7.07%
+Truck%_2024 2019 62.92%
+AADT_2023 234 7.29%
+Truck%_2023 2125 66.22%
+AADT_2022 252 7.85%
+Truck%_2022 2149 66.97%
+AADT_2021 195 6.08%
+Truck%_2021 2138 66.63%
+AADT_2020 230 7.17%
+Truck%_2020 2240 69.80%
+AADT_2019 241 7.51%
+Truck%_2019 2335 72.76%
+AADT_2018 235 7.32%
+Truck%_2018 2546 79.34%
+AADT_2017 233 7.26%
+Truck%_2017 2891 90.09%
+AADT_2016 251 7.82%
+Truck%_2016 2028 63.20%
+AADT_2015 252 7.85%
+Truck%_2015 2115 65.91%
+ANNUAL MISSING denominator 2985
+Functional Class 0 0.00%
+Latitude 0 0.00%
+Longitude 0 0.00%
+Single-Unit Truck AADT 1439 48.21%
+Combo-Unit Truck AADT 1444 48.38%
+% Peak SU Trucks 1489 49.88%
+% Peak CU Trucks 1489 49.88%
+K-Factor 147 4.92%
+D-Factor 152 5.09%
+DUPLICATES
+067-2330 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2020', 'Truck%_2020', 'AADT_2019', 'Truck%_2019', 'AADT_2018', 'AADT_2017', 'AADT_2016', 'Truck%_2016', 'AADT_2015', 'Truck%_2015'] coords [(33.850103, -84.695758), (33.85892, -84.697425)]
+067-2334 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'AADT_2023', 'AADT_2022', 'AADT_2021', 'AADT_2019', 'Truck%_2019', 'AADT_2018', 'Truck%_2018', 'AADT_2017', 'Truck%_2017', 'AADT_2016', 'Truck%_2016', 'AADT_2015', 'Truck%_2015'] coords [(33.8729, -84.71427), (33.87299, -84.71438)]
+067-2429 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2020', 'Truck%_2020', 'AADT_2019', 'Truck%_2019', 'AADT_2018', 'AADT_2016', 'AADT_2015'] coords [(33.94118, -84.52686), (33.941323, -84.527355)]
+121-0124 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2019', 'AADT_2018', 'AADT_2017', 'AADT_2016', 'AADT_2015'] coords [(33.95773, -84.36489), (33.960726, -84.365621)]
+121-0456 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2020', 'Truck%_2020', 'AADT_2019', 'Truck%_2019', 'Truck%_2018', 'AADT_2016', 'AADT_2015'] coords [(33.87719, -84.364564), (33.8771, -84.3643)]
+121-0989 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2019', 'AADT_2018', 'AADT_2017', 'AADT_2016', 'Truck%_2016', 'AADT_2015', 'Truck%_2015'] coords [(33.82873, -84.42027), (33.82874, -84.42146)]
+121-5016 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2019', 'AADT_2018', 'AADT_2017', 'AADT_2016'] coords [(33.7837, -84.4075), (33.783769, -84.407416)]
+121-5108 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2017', 'Truck%_2017', 'AADT_2016', 'Truck%_2016', 'AADT_2015', 'Truck%_2015'] coords [(33.811382, -84.392342), (33.818841, -84.388716)]
+121-5419 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2020', 'Truck%_2020', 'AADT_2019', 'Truck%_2019', 'AADT_2018', 'Truck%_2018', 'Truck%_2017', 'AADT_2016', 'AADT_2015'] coords [(33.697588, -84.42277), (33.697444, -84.42434)]
+135-0229 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2020', 'Truck%_2020', 'AADT_2019', 'Truck%_2019', 'AADT_2018', 'Truck%_2018', 'AADT_2016', 'Truck%_2016', 'AADT_2015'] coords [(33.9679, -84.2222), (33.975778, -84.218626)]
+135-0245 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2020', 'Truck%_2020', 'AADT_2019', 'Truck%_2019', 'AADT_2018', 'Truck%_2018', 'AADT_2016', 'Truck%_2016', 'AADT_2015', 'Truck%_2015'] coords [(33.96936, -84.01282), (33.97022, -84.011362)]
+135-6287 different fields ['Latitude', 'Longitude', 'AADT_2025', 'Truck%_2025', 'AADT_2024', 'Truck%_2024', 'AADT_2023', 'Truck%_2023', 'AADT_2022', 'Truck%_2022', 'AADT_2021', 'Truck%_2021', 'AADT_2020', 'Truck%_2020', 'AADT_2019', 'Truck%_2019', 'AADT_2018', 'Truck%_2018', 'AADT_2016', 'Truck%_2016', 'AADT_2015', 'Truck%_2015'] coords [(33.922474, -84.188099), (33.922417, -84.188204)]
+MATCH 2985 HIST_ONLY 212
+CONFLICT AADT_2025 0 []
+CONFLICT Functional Class 0 []
+CONFLICT Latitude 0 []
+CONFLICT Longitude 0 []
+VALUES
+HIST AADT_2025 n 2985 negative 0 zero 0 min 10 max 404000 over100 -
+HIST Truck%_2025 n 1385 negative 0 zero 0 min 1.1 max 31 over100 0
+HIST AADT_2024 n 2982 negative 0 zero 0 min 10 max 405000 over100 -
+HIST Truck%_2024 n 1190 negative 0 zero 0 min 1.1 max 31.1 over100 0
+HIST AADT_2023 n 2975 negative 0 zero 0 min 10 max 397000 over100 -
+HIST Truck%_2023 n 1084 negative 0 zero 0 min 1 max 31 over100 0
+HIST AADT_2022 n 2957 negative 0 zero 0 min 10 max 398000 over100 -
+HIST Truck%_2022 n 1060 negative 0 zero 0 min 0.9 max 32.6 over100 0
+HIST AADT_2021 n 3014 negative 0 zero 0 min 10 max 388000 over100 -
+HIST Truck%_2021 n 1071 negative 0 zero 0 min 0.8 max 32.7 over100 0
+HIST AADT_2020 n 2979 negative 0 zero 0 min 10 max 352000 over100 -
+HIST Truck%_2020 n 969 negative 0 zero 0 min 0.8 max 32.6 over100 0
+HIST AADT_2019 n 2968 negative 0 zero 0 min 10 max 420000 over100 -
+HIST Truck%_2019 n 874 negative 0 zero 0 min 0.8 max 32.7 over100 0
+HIST AADT_2018 n 2974 negative 0 zero 0 min 10 max 403000 over100 -
+HIST Truck%_2018 n 663 negative 0 zero 0 min 0.8 max 32.7 over100 0
+HIST AADT_2017 n 2976 negative 0 zero 0 min 10 max 323000 over100 -
+HIST Truck%_2017 n 318 negative 0 zero 0 min 0.9 max 18.9 over100 0
+HIST AADT_2016 n 2958 negative 0 zero 0 min 10 max 404000 over100 -
+HIST Truck%_2016 n 1181 negative 0 zero 0 min 0.2 max 38.3 over100 0
+HIST AADT_2015 n 2957 negative 0 zero 0 min 10 max 382000 over100 -
+HIST Truck%_2015 n 1094 negative 0 zero 0 min 0.2 max 35 over100 0
+ANNUAL AADT n 2985 negative 0 zero 0 min 10 max 404000 over100 -
+ANNUAL Single-Unit Truck AADT n 1546 negative 0 zero 1 min 0 max 11344 over100 -
+ANNUAL Combo-Unit Truck AADT n 1541 negative 0 zero 156 min 0 max 24069 over100 -
+ANNUAL % Peak SU Trucks n 1496 negative 0 zero 101 min 0 max 15.798 over100 0
+ANNUAL % Peak CU Trucks n 1496 negative 0 zero 468 min 0 max 2.339 over100 0
+ANNUAL K-Factor n 2838 negative 0 zero 0 min 0.0602 max 0.5 over100 -
+ANNUAL D-Factor n 2833 negative 0 zero 0 min 0.5 max 1 over100 -
+ANNUAL Future AADT n 2985 negative 0 zero 0 min 20 max 509000 over100 -
+ROUNDING
+2015 nonconforming 1915 of 2957 examples [('067-0003', 22700), ('067-0005', 40200), ('067-0007', 31900)]
+2016 nonconforming 1947 of 2958 examples [('067-0003', 24900), ('067-0007', 32700), ('067-0009', 32600)]
+2017 nonconforming 1902 of 2976 examples [('067-0003', 26400), ('067-0005', 45600), ('067-0007', 34600)]
+2018 nonconforming 1926 of 2974 examples [('067-0003', 26700), ('067-0007', 33600), ('067-0012', 41900)]
+2019 nonconforming 1926 of 2968 examples [('067-0003', 26900), ('067-0005', 46300), ('067-0007', 33800)]
+2020 nonconforming 1928 of 2979 examples [('067-0003', 27800), ('067-0005', 42700), ('067-0007', 31600)]
+2021 nonconforming 1959 of 3014 examples [('067-0003', 30100), ('067-0007', 34200), ('067-0009', 34200)]
+2022 nonconforming 1968 of 2957 examples [('067-0003', 27600), ('067-0009', 35600), ('067-0014', 36100)]
+2023 nonconforming 1936 of 2975 examples [('067-0003', 27900), ('067-0007', 33900), ('067-0016', 35700)]
+2024 nonconforming 1956 of 2982 examples [('067-0003', 29600), ('067-0005', 49700), ('067-0007', 33600)]
+2025 nonconforming 1990 of 2985 examples [('067-0003', 29600), ('067-0005', 49600), ('067-0009', 31800)]
+TRUCK RELATION

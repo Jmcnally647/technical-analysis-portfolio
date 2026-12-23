@@ -1,0 +1,141 @@
+INVENTORY aadt_and_truckpct_2025 annualized_statistics_2025 3209 3197 2985 2985
+COUNTY Cobb 830 827 735
+COUNTY Fulton 1599 1593 1529
+COUNTY Gwinnett 780 777 721
+DUPLICATES 12 ['067-2330', '067-2334', '067-2429', '121-0124', '121-0456', '121-0989', '121-5016', '121-5108', '121-5419', '135-0229', '135-0245', '135-6287']
+DUP DETAIL 067-2330 identical False coords identical False different fields 22
+DUP DETAIL 067-2334 identical False coords identical False different fields 18
+DUP DETAIL 067-2429 identical False coords identical False different fields 19
+DUP DETAIL 121-0124 identical False coords identical False different fields 13
+DUP DETAIL 121-0456 identical False coords identical False different fields 19
+DUP DETAIL 121-0989 identical False coords identical False different fields 19
+DUP DETAIL 121-5016 identical False coords identical False different fields 10
+DUP DETAIL 121-5108 identical False coords identical False different fields 18
+DUP DETAIL 121-5419 identical False coords identical False different fields 21
+DUP DETAIL 135-0229 identical False coords identical False different fields 21
+DUP DETAIL 135-0245 identical False coords identical False different fields 22
+DUP DETAIL 135-6287 identical False coords identical False different fields 22
+MATCH 2985 212 0
+CROSS AADT_2025 2985 of 2985 matched ids with duplicates 12
+CROSS Functional Class 2985 of 2985 matched ids with duplicates 12
+CROSS Latitude 2985 of 2985 matched ids with duplicates 12
+CROSS Longitude 2985 of 2985 matched ids with duplicates 12
+MISSING HIST denominator 3209
+MISSING AADT_2015 252 7.85
+MISSING Truck%_2015 2115 65.91
+MISSING AADT_2016 251 7.82
+MISSING Truck%_2016 2028 63.2
+MISSING AADT_2017 233 7.26
+MISSING Truck%_2017 2891 90.09
+MISSING AADT_2018 235 7.32
+MISSING Truck%_2018 2546 79.34
+MISSING AADT_2019 241 7.51
+MISSING Truck%_2019 2335 72.76
+MISSING AADT_2020 230 7.17
+MISSING Truck%_2020 2240 69.8
+MISSING AADT_2021 195 6.08
+MISSING Truck%_2021 2138 66.63
+MISSING AADT_2022 252 7.85
+MISSING Truck%_2022 2149 66.97
+MISSING AADT_2023 234 7.29
+MISSING Truck%_2023 2125 66.22
+MISSING AADT_2024 227 7.07
+MISSING Truck%_2024 2019 62.92
+MISSING AADT_2025 224 6.98
+MISSING Truck%_2025 1824 56.84
+MISSING Functional Class 76 2.37
+MISSING Latitude 0 0.0
+MISSING Longitude 0 0.0
+MISSING ANNUAL denominator 2985
+MISSING Single-Unit Truck AADT 1439 48.21
+MISSING Combo-Unit Truck AADT 1444 48.38
+MISSING % Peak SU Trucks 1489 49.88
+MISSING % Peak CU Trucks 1489 49.88
+MISSING K-Factor 147 4.92
+MISSING D-Factor 152 5.09
+MISSING Functional Class 0 0.0
+MISSING Latitude 0 0.0
+MISSING Longitude 0 0.0
+YEAR Cobb 2015 767 17232.2 8000 32180.5
+YEAR Cobb 2016 769 17637.1 8380 32607.5
+YEAR Cobb 2017 773 18313.7 8780 33110.1
+YEAR Cobb 2018 775 18087.8 8620 33119.3
+YEAR Cobb 2019 768 18088.8 8490.0 34036.2
+YEAR Cobb 2020 764 16069.3 7800.0 29362.9
+YEAR Cobb 2021 770 17135.9 8320.0 31825.9
+YEAR Cobb 2022 733 18193.4 8890 33327.3
+YEAR Cobb 2023 735 18290.3 9180 33686.2
+YEAR Cobb 2024 736 18410.4 9445.0 33710.1
+YEAR Cobb 2025 735 18411.6 9340 33455.8
+PAIR Cobb 713 17969.6 18137.4 167.9 0.93 0 356 337 20
+STATS Cobb {'Estimated': 475, 'Actual': 238, 'Calculated': 22}
+TRUCK Cobb Truck%_2015 267 3.92 3
+TRUCK Cobb Truck%_2025 305 5.01 4.5
+CLASS Cobb 1U : Urban Principal Arterial - Interstate 131 44892.4 12300
+CLASS Cobb 3U : Urban Principal Arterial - Other 92 27670.1 30250.0
+CLASS Cobb 4U : Urban Minor Arterial 174 21554.8 20700.0
+CLASS Cobb 5U : Urban Major Collector 76 11384.6 10100.0
+CLASS Cobb 6U : Urban Minor Collector 1 5020 5020
+CLASS Cobb 7U : Urban Local 261 1859.0 440
+YEAR Fulton 2015 1521 20998.7 7700 45500.6
+YEAR Fulton 2016 1519 21938.2 8000 48144.7
+YEAR Fulton 2017 1528 22757.0 8585.0 47322.7
+YEAR Fulton 2018 1525 22734.5 8620 48391.2
+YEAR Fulton 2019 1527 23162.9 8770 49796.1
+YEAR Fulton 2020 1523 20062.1 7530 42472.5
+YEAR Fulton 2021 1528 21471.0 7875.0 46585.3
+YEAR Fulton 2022 1520 22114.5 8130.0 48153.1
+YEAR Fulton 2023 1522 22415.1 8350.0 48954.8
+YEAR Fulton 2024 1524 22390.1 8365.0 48421.7
+YEAR Fulton 2025 1529 22308.6 8560 47897.0
+PAIR Fulton 1480 20980.5 22217.8 1237.3 5.9 140.0 859 597 24
+STATS Fulton {'Actual': 685, 'Estimated': 771, 'Calculated': 73}
+TRUCK Fulton Truck%_2015 592 4.53 3.3
+TRUCK Fulton Truck%_2025 756 5.05 3.8
+CLASS Fulton 1U : Urban Principal Arterial - Interstate 358 54918.9 12900.0
+CLASS Fulton 2U : Urban Principal Arterial - Freeways & Expressways 108 32134.4 11550.0
+CLASS Fulton 3R : Rural Principal Arterial - Other 1 6000 6000
+CLASS Fulton 3U : Urban Principal Arterial - Other 130 29583 28500.0
+CLASS Fulton 4R : Rural Minor Arterial 5 2908 1200
+CLASS Fulton 4U : Urban Minor Arterial 363 14127.0 12600
+CLASS Fulton 5R : Rural Major Collector 3 620 630
+CLASS Fulton 5U : Urban Major Collector 241 6330.1 5380
+CLASS Fulton 6R : Rural Minor Collector 2 875 875.0
+CLASS Fulton 6U : Urban Minor Collector 13 4166.2 3680
+CLASS Fulton 7R : Rural Local 3 70 100
+CLASS Fulton 7U : Urban Local 302 1325.9 410.0
+YEAR Gwinnett 2015 669 17762.4 9300 32565.4
+YEAR Gwinnett 2016 670 18126.4 9190.0 32998.3
+YEAR Gwinnett 2017 675 19245.0 9710 35020.2
+YEAR Gwinnett 2018 674 19247.3 10150.0 35543.9
+YEAR Gwinnett 2019 673 18063.2 9850 33126.8
+YEAR Gwinnett 2020 692 16379.3 8945.0 29302.1
+YEAR Gwinnett 2021 716 17028.4 8930.0 31076.8
+YEAR Gwinnett 2022 704 17615.1 8915.0 32221.6
+YEAR Gwinnett 2023 718 17466.1 8775.0 32448.2
+YEAR Gwinnett 2024 722 17580.2 8865.0 32576.7
+YEAR Gwinnett 2025 721 17662.5 9090 32677.5
+PAIR Gwinnett 639 16995.5 17826.7 831.3 4.89 210 391 239 9
+STATS Gwinnett {'Actual': 202, 'Estimated': 509, 'Calculated': 10}
+TRUCK Gwinnett Truck%_2015 235 4.49 3.7
+TRUCK Gwinnett Truck%_2025 324 5.31 4.5
+CLASS Gwinnett 1U : Urban Principal Arterial - Interstate 97 40427.3 11500
+CLASS Gwinnett 2U : Urban Principal Arterial - Freeways & Expressways 74 16131.4 6310.0
+CLASS Gwinnett 3U : Urban Principal Arterial - Other 69 39296.1 39100
+CLASS Gwinnett 4U : Urban Minor Arterial 157 21071.5 19200
+CLASS Gwinnett 5U : Urban Major Collector 90 11011.2 9450.0
+CLASS Gwinnett 6U : Urban Minor Collector 2 4895 4895.0
+CLASS Gwinnett 7U : Urban Local 232 2582.1 550.0
+ROUND 2015 1915 2957
+ROUND 2016 1947 2958
+ROUND 2017 1902 2976
+ROUND 2018 1926 2974
+ROUND 2019 1926 2968
+ROUND 2020 1928 2979
+ROUND 2021 1959 3014
+ROUND 2022 1968 2957
+ROUND 2023 1936 2975
+ROUND 2024 1956 2982
+ROUND 2025 1990 2985
+TRUCK_EXCEED 0 []
+TRUCK_RECON 1373 abs difference >0.1pp 0 median abs difference 0.025 examples []

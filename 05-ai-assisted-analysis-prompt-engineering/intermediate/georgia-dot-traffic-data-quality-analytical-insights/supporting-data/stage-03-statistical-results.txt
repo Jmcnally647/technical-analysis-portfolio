@@ -1,0 +1,101 @@
+DUP ['067-2330', '067-2334', '067-2429', '121-0124', '121-0456', '121-0989', '121-5016', '121-5108', '121-5419', '135-0229', '135-0245', '135-6287']
+YEAR ALL county/year n mean median sd
+067 2015 767 17232.2 8000 32180.5
+067 2016 769 17637.1 8380 32607.5
+067 2017 773 18313.7 8780 33110.1
+067 2018 775 18087.8 8620 33119.3
+067 2019 768 18088.8 8490.0 34036.2
+067 2020 764 16069.3 7800.0 29362.9
+067 2021 770 17135.9 8320.0 31825.9
+067 2022 733 18193.4 8890 33327.3
+067 2023 735 18290.3 9180 33686.2
+067 2024 736 18410.4 9445.0 33710.1
+067 2025 735 18411.6 9340 33455.8
+121 2015 1521 20998.7 7700 45500.6
+121 2016 1519 21938.2 8000 48144.7
+121 2017 1528 22757.0 8585.0 47322.7
+121 2018 1525 22734.5 8620 48391.2
+121 2019 1527 23162.9 8770 49796.1
+121 2020 1523 20062.1 7530 42472.5
+121 2021 1528 21471.0 7875.0 46585.3
+121 2022 1520 22114.5 8130.0 48153.1
+121 2023 1522 22415.1 8350.0 48954.8
+121 2024 1524 22390.1 8365.0 48421.7
+121 2025 1529 22308.6 8560 47897.0
+135 2015 669 17762.4 9300 32565.4
+135 2016 670 18126.4 9190.0 32998.3
+135 2017 675 19245.0 9710 35020.2
+135 2018 674 19247.3 10150.0 35543.9
+135 2019 673 18063.2 9850 33126.8
+135 2020 692 16379.3 8945.0 29302.1
+135 2021 716 17028.4 8930.0 31076.8
+135 2022 704 17615.1 8915.0 32221.6
+135 2023 718 17466.1 8775.0 32448.2
+135 2024 722 17580.2 8865.0 32576.7
+135 2025 721 17662.5 9090 32677.5
+MATCHED 2015 2025 unique unambiguous with both
+067 n 713 2015 (713, 17969.6, 9230, 32998.6) 2025 (713, 18137.4, 9140, 33753.7) mean change 167.9 median change 0 mean relative 0.93 increase 356 decrease 337 same 20
+121 n 1480 2015 (1480, 20980.5, 7755.0, 45721.0) 2025 (1480, 22217.8, 8305.0, 48395.1) mean change 1237.3 median change 140.0 mean relative 5.9 increase 859 decrease 597 same 24
+135 n 639 2015 (639, 16995.5, 9300, 31062.6) 2025 (639, 17826.7, 9410, 32248.6) mean change 831.3 median change 210 mean relative 4.89 increase 391 decrease 239 same 9
+STATS TYPE
+067 Counter({'Estimated': 475, 'Actual': 238, 'Calculated': 22})
+121 Counter({'Estimated': 771, 'Actual': 685, 'Calculated': 73})
+135 Counter({'Estimated': 509, 'Actual': 202, 'Calculated': 10})
+TRUCK annual historical 2015 2020 2025
+067 2015 267 3.9 3 2.8 missing 563
+067 2017 82 4.0 3.7 1.8 missing 748
+067 2020 219 4.6 4 3.0 missing 611
+067 2025 305 5.0 4.5 2.9 missing 525
+121 2015 592 4.5 3.3 3.8 missing 1007
+121 2017 169 4.8 3.6 3.5 missing 1430
+121 2020 527 5.0 3.7 4.0 missing 1072
+121 2025 756 5.1 3.8 4.0 missing 843
+135 2015 235 4.5 3.7 2.8 missing 545
+135 2017 67 4.5 3.4 2.6 missing 713
+135 2020 223 5.0 4.1 3.2 missing 557
+135 2025 324 5.3 4.5 2.9 missing 456
+FUNCTIONAL 2025
+067 '7U : Urban Local' 261 1859.0 440 2766.9
+067 '4U : Urban Minor Arterial' 174 21554.8 20700.0 10166.8
+067 '1U : Urban Principal Arterial - Interstate' 131 44892.4 12300 68036.9
+067 '3U : Urban Principal Arterial - Other' 92 27670.1 30250.0 13513.5
+067 '5U : Urban Major Collector' 76 11384.6 10100.0 5828.8
+067 '6U : Urban Minor Collector' 1 5020 5020 0.0
+121 '4U : Urban Minor Arterial' 363 14127.0 12600 8488.3
+121 '1U : Urban Principal Arterial - Interstate' 358 54918.9 12900.0 84973.3
+121 '7U : Urban Local' 302 1325.9 410.0 2047.6
+121 '5U : Urban Major Collector' 241 6330.1 5380 4167.2
+121 '3U : Urban Principal Arterial - Other' 130 29583 28500.0 11400.4
+121 '2U : Urban Principal Arterial - Freeways & Expressways' 108 32134.4 11550.0 47825.4
+121 '6U : Urban Minor Collector' 13 4166.2 3680 3302.6
+121 '4R : Rural Minor Arterial' 5 2908 1200 3615.1
+121 '5R : Rural Major Collector' 3 620 630 118.6
+121 '7R : Rural Local' 3 70 100 42.4
+121 '6R : Rural Minor Collector' 2 875 875.0 405.0
+121 '3R : Rural Principal Arterial - Other' 1 6000 6000 0.0
+135 '7U : Urban Local' 232 2582.1 550.0 3997.0
+135 '4U : Urban Minor Arterial' 157 21071.5 19200 10374.7
+135 '1U : Urban Principal Arterial - Interstate' 97 40427.3 11500 74910.5
+135 '5U : Urban Major Collector' 90 11011.2 9450.0 6507.0
+135 '2U : Urban Principal Arterial - Freeways & Expressways' 74 16131.4 6310.0 24735.7
+135 '3U : Urban Principal Arterial - Other' 69 39296.1 39100 14371.8
+135 '6U : Urban Minor Collector' 2 4895 4895.0 435.0
+TRUCK ANNUAL
+067 Single-Unit Truck AADT 353 639.6 400 968.5 missing 382
+067 Combo-Unit Truck AADT 352 366.3 63.5 1885.3 missing 383
+067 % Peak SU Trucks 340 0.5 0.3 0.9 missing 395
+067 % Peak CU Trucks 340 0.1 0.0 0.1 missing 395
+067 K-Factor 691 0.1 0.1 0.0 missing 44
+067 D-Factor 686 0.7 0.6 0.2 missing 49
+121 Single-Unit Truck AADT 833 523.9 285 841.5 missing 696
+121 Combo-Unit Truck AADT 831 344.0 29 1529.5 missing 698
+121 % Peak SU Trucks 807 0.4 0.2 0.9 missing 722
+121 % Peak CU Trucks 807 0.1 0.0 0.2 missing 722
+121 K-Factor 1449 0.1 0.1 0.0 missing 80
+121 D-Factor 1449 0.7 0.6 0.2 missing 80
+135 Single-Unit Truck AADT 360 780.1 482.5 1081.4 missing 361
+135 Combo-Unit Truck AADT 358 557.6 91.0 2259.9 missing 363
+135 % Peak SU Trucks 349 0.4 0.2 0.5 missing 372
+135 % Peak CU Trucks 349 0.1 0.0 0.1 missing 372
+135 K-Factor 698 0.1 0.1 0.0 missing 23
+135 D-Factor 698 0.7 0.6 0.2 missing 23
