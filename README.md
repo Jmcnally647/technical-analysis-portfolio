@@ -42,6 +42,7 @@ The portfolio currently includes nine completed projects distributed across five
 ### 05 — AI-Assisted Analysis & Prompt Engineering
 
 - **Project 05 | Basic — Structured Prompt Design & Work Item Quality Improvement:** A structured prompt library designed to support requirements analysis, backlog refinement, technical investigation, testing, and security-related work item development across Jira and Azure DevOps.
+- **Project 10 | Intermediate — Georgia DOT Traffic Data Quality & Analytical Insights:** An AI-assisted analysis project evaluating public transportation datasets through structured prompt engineering, data-quality assessment, cross-workbook reconciliation, statistical analysis, and independent verification. Compares baseline and multi-stage analytical approaches to demonstrate improved traceability, evidence-based findings, and human oversight.
 
 These projects use a combination of fictional enterprise scenarios and real public datasets. Each is designed to demonstrate practical analytical methods, structured problem-solving, technical evaluation, and professional deliverables.
 ---
